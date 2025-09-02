@@ -111,8 +111,8 @@ export default function Home() {
 
   <div className="absolute inset-0 bg-black/50" />
 
-  <div className="absolute inset-0 z-10 flex flex-col justify-center items-start gap-3 pl-10 md:pl-12 not-prose">
-    <h1 className="font-anton uppercase tracking-wide text-3xl sm:!text-8xl md:!text-8xl text-amber-300 leading-none">
+  <div className="absolute inset-0 z-10 flex flex-col justify-center items-start gap-3 pl-10 md:pl-36 md:pl-12 not-prose">
+    <h1 className="font-anton uppercase tracking-wide text-5xl sm:!text-5xl md:!text-8xl text-amber-300 leading-none">
       Upcoming events
     </h1>
     <a

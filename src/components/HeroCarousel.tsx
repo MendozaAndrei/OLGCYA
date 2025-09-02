@@ -62,7 +62,7 @@ export default function HeroCarousel() {
           <div className="absolute top-1/2 -translate-y-1/2 text-left text-center text-white pl-10 pr-10 md:right-40 md:text-left md:w-150">
             <h1 className="text-2xl uppercase font-bold">Coffee with God</h1>
             <p className="mt-4 text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
-            <ButtonDefault href="/about">Click me and you'll be saved!</ButtonDefault>
+            <ButtonDefault href="/about">Click me and you&#39;ll be saved!</ButtonDefault>
           </div>
 
           
