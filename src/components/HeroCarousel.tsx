@@ -1,11 +1,7 @@
 'use client';
 
-'use client';
-
 import dynamic from 'next/dynamic';
-import Image from 'next/image';
-import { useEffect, useState } from 'react';
-
+  
 // Import subcomponents client-only
 const TECarousel = dynamic(
   () => import('tw-elements-react').then(m => m.TECarousel),
@@ -37,7 +33,13 @@ function ButtonDefault({
 }
 export default function HeroCarousel() {
   return (
+  
     <div className="relative w-full h-[60vh] md:h-[80vh] lg:h-[90vh]">
+      {/*  
+        Make it seem better and more fixed. 
+        MIBOMBOCLAT BOMBOSCRALAT find more shit examples that have carousels on them and see how they are laid out. 
+        Make it make a little more sense on the figma, maybe have that shit set out ya feel. 
+      */}
       <TECarousel
         showControls
         showIndicators
@@ -59,11 +61,11 @@ export default function HeroCarousel() {
               alt="First slide"
               className="absolute inset-0 h-full w-full object-cover"
             />
-          <div className="absolute top-1/2 -translate-y-1/2 text-left text-center text-white pl-10 pr-10 md:right-40 md:text-left md:w-150">
-            <h1 className="text-2xl uppercase font-bold">Coffee with God</h1>
-            <p className="mt-4 text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
-            <ButtonDefault href="/about">Click me and you&#39;ll be saved!</ButtonDefault>
-          </div>
+            <div className="absolute top-1/2 -translate-y-1/2 text-left text-white mt-20 pl-15 pr-15 sm:!pl-20 sm:!pl-20 md:right-40 md:text-left md:w-150">
+              <h1 className="font-anton !tracking-wider text-3xl md:!text-4xl uppercase">Coffee with God</h1>
+              <p className="mt-4 md:!text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+              <ButtonDefault href="/AboutUs">See More!</ButtonDefault>
+            </div>
 
           
           </TECarouselItem>
@@ -75,13 +77,15 @@ export default function HeroCarousel() {
           >
             <img
               src="/home/2.png"
-              alt="Second slide"
+              alt="First slide"
               className="absolute inset-0 h-full w-full object-cover"
             />
-          <div className="absolute top-1/2 -translate-y-1/2 text-left text-center text-white pl-10 pr-10 md:right-40 md:text-left md:w-150">
-            <h1 className="text-2xl uppercase font-bold">Bible Study</h1>
-            <p className="mt-4 text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
-          </div>
+            <div className="absolute top-1/2 -translate-y-1/2 text-left text-white mt-20 pl-10 pr-10 md:right-40 md:text-left md:w-150">
+              <h1 className="font-anton !tracking-wider text-3xl md:!text-4xl uppercase">Bible Study</h1>
+              <p className="mt-4 md:!text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+              <ButtonDefault href="/about">See More!</ButtonDefault>
+            </div>
+
           </TECarouselItem>
 
           {/* Slide 3 */}
@@ -91,43 +95,49 @@ export default function HeroCarousel() {
           >
             <img
               src="/home/3.png"
-              alt="Second slide"
+              alt="First slide"
               className="absolute inset-0 h-full w-full object-cover"
             />
-              <div className="absolute top-1/2 -translate-y-1/2 text-left text-center text-white pl-10 pr-10 md:right-40 md:text-left md:w-150">
-                <h1 className="text-2xl uppercase font-bold">Hiking with Faith</h1>
-                <p className="mt-4 text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
-              </div>
-              </TECarouselItem>
+            <div className="absolute top-1/2 -translate-y-1/2 text-left text-white mt-20 pl-10 pr-10 md:right-40 md:text-left md:w-150">
+              <h1 className="font-anton !tracking-wider text-3xl md:!text-4xl uppercase">Hiking with Faith</h1>
+              <p className="mt-4 md:!text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+              <ButtonDefault href="/about">See More!</ButtonDefault>
+            </div>
 
-        <TECarouselItem
-          itemID={4}
-          className="relative float-left -mr-[100%] hidden h-full w-full !transform-none opacity-0 transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
-        >
-          <img
-            src="/home/4.png"
-            alt="Second slide"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-            <div className="absolute top-1/2 -translate-y-1/2 text-left text-center text-white pl-10 pr-10 md:right-40 md:text-left md:w-150">
-              <h1 className="text-2xl uppercase font-bold">Adoration</h1>
-              <p className="mt-4 text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+          </TECarouselItem>
+
+          <TECarouselItem
+            itemID={4}
+            className="relative float-left -mr-[100%] hidden h-full w-full !transform-none opacity-0 transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
+          >
+            <img
+              src="/home/4.png"
+              alt="First slide"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <div className="absolute top-1/2 -translate-y-1/2 text-left text-white mt-20 pl-10 pr-10 md:right-40 md:text-left md:w-150">
+              <h1 className="font-anton !tracking-wide text-3xl md:!text-4xl uppercase">Adoration</h1>
+              <p className="mt-4 md:!text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+              <ButtonDefault href="/about">See More!</ButtonDefault>
             </div>
-            </TECarouselItem>
-        <TECarouselItem
-          itemID={5}
-          className="relative float-left -mr-[100%] hidden h-full w-full !transform-none opacity-0 transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
-        >
-          <img
-            src="/home/5.png"
-            alt="Second slide"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-            <div className="absolute top-1/2 -translate-y-1/2 text-left text-center text-white pl-10 pr-10 md:right-40 md:text-left md:w-150">
-              <h1 className="text-2xl uppercase font-bold">Sports Night</h1>
-              <p className="mt-4 text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+
+          </TECarouselItem>
+          <TECarouselItem
+            itemID={5}
+            className="relative float-left -mr-[100%] hidden h-full w-full !transform-none opacity-0 transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
+          >
+            <img
+              src="/home/5.png"
+              alt="First slide"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <div className="absolute top-1/2 -translate-y-1/2 text-left text-white mt-20 pl-10 pr-10 md:right-40 md:text-left md:w-150">
+              <h1 className="font-anton !tacking-wide text-3xl md:!text-4xl uppercase">Sports Night</h1>
+              <p className="mt-4 md:!text-lg line-clamp-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer commodo sapien non sodales dignissim. Mauris vitae turpis ante. Mauris id sollicitudin ligula.</p>
+              <ButtonDefault href="/about">See More!</ButtonDefault>
             </div>
-            </TECarouselItem>
+
+          </TECarouselItem>
 
 
             </div>

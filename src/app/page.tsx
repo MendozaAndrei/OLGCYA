@@ -1,7 +1,6 @@
 'use client';
 import Image from "next/image";
 import dynamic from 'next/dynamic';
-import { Button } from "@material-tailwind/react"
 const HeroCarousel = dynamic(() => import('@/components/HeroCarousel'), { ssr: false });
 
 
@@ -85,7 +84,13 @@ export default function Home() {
         </p>
       </div>
     </div>
-
+{/*END OF ABOUT US SECTION - 
+- Future plans:
+  - Probably fix the layout of this. 
+  - More context and probably a better look on the images 
+  - Text change? Most definitely 
+  - Color change and update on the texts. Probably a more friendly text and layout on it. 
+*/}
 
 
 
